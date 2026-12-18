@@ -13,7 +13,7 @@ from pathlib import Path
 import pandas as pd
 
 BASE_DIR = Path(__file__).parent
-CSV_PATH = BASE_DIR / "data" / "raw_sales.csv"
+CSV_PATH = BASE_DIR / "raw_sales.csv"
 DB_PATH = BASE_DIR / "sales.db"
 TABLE_NAME = "sales"
 
