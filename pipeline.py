@@ -19,7 +19,7 @@ TABLE_NAME = "sales"
 
 
 def read_data(path):
-    """Step 1: Read the CSV file into a table (DataFrame)."""
+    """Step 1: Read the CSV file."""
     df = pd.read_csv(path)
     print(f"Read {len(df)} rows from {path.name}")
     return df
