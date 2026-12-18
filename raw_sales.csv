@@ -1,0 +1,44 @@
+order_id,order_date,customer_name,product,category,quantity,unit_price,country,city
+1003,2025-01-03,Sofia,Office Chair,Home,4,140.0,Germany,Munich
+1036,2025-01-03,Jonas,Smartphone,Electronics,5,520.0,Turkey,Istanbul
+1015,2025-01-04,Mia,Smartphone,Electronics,4,520.0,Turkey,Istanbul
+1038,2025-01-04,,Smartphone,Electronics,4,520.0,Azerbaijan,Baku
+1024,2025-01-06,Tural,Desk Lamp,Home,4,25.0,Azerbaijan,Baku
+1033,2025-01-07,Murad,Notebook,Stationery,2,4.5,Azerbaijan,Baku
+1005,2025-01-08,Kerem,Backpack,Accessories,1,45.0,Turkey,Istanbul
+1034,2025-01-11,Kerem,Desk Lamp,Home,1,25.0,Germany,Munich
+1002,2025-01-12,Kerem,Backpack,Accessories,1,45.0,Turkey,Istanbul
+1004,2025-01-18,Sofia,Laptop,Electronics,1,850.0,Germany,
+1010,2025-01-19,Anna,Office Chair,Home,5,140.0,France,Paris
+1027,2025-02-05,Jonas,Headphones,Electronics,2,60.0,Germany,Berlin
+1016,2025-02-16,Sofia,Headphones,Electronics,1,60.0,Germany,Hamburg
+1022,2025-02-20,Murad,Desk Lamp,Home,4,25.0,Germany,Hamburg
+1030,2025-02-23,Mia,Office Chair,Home,5,140.0,Germany,Hamburg
+1025,2025-02-27,Sofia,Office Chair,Home,,140.0,Germany,Hamburg
+1039,2025-03-03,Leyla,Desk Lamp,Home,1,25.0,Azerbaijan,Baku
+1023,2025-03-05,Jonas,Laptop,Electronics,4,850.0,Germany,Munich
+1007,2025-03-14,Leyla,Office Chair,Home,5,140.0,Germany,Munich
+1019,2025-03-16,Murad,Laptop,Electronics,1,850.0,Germany,Berlin
+1008,2025-03-18,Leyla,Laptop,Electronics,1,850.0,Turkey,Istanbul
+1020,2025-03-21,Kerem,Notebook,Stationery,4,4.5,France,Paris
+1006,2025-04-02,Jonas,Office Chair,Home,1,,Turkey,Istanbul
+1012,2025-04-12,Elif,Desk Lamp,Home,2,25.0,Turkey,Istanbul
+1026,2025-04-12,Sofia,Smartphone,Electronics,2,520.0,France,Paris
+1032,2025-04-13,Murad,Desk Lamp,Home,4,25.0,Azerbaijan,Baku
+1029,2025-04-18,Pierre,Laptop,Electronics,5,850.0,Germany,Munich
+1001,2025-04-21,Anna,Smartphone,Electronics,1,520.0,Germany,Munich
+1021,2025-04-22,,Smartphone,Electronics,1,520.0,France,Paris
+1035,2025-05-05,Mia,Laptop,Electronics,1,850.0,Germany,Berlin
+1028,2025-05-06,Elif,Laptop,Electronics,3,850.0,Azerbaijan,Baku
+1014,2025-05-16,Pierre,Office Chair,Home,4,140.0,Germany,Hamburg
+1018,2025-05-16,Kerem,Notebook,Stationery,4,4.5,Germany,Hamburg
+1017,2025-05-19,Pierre,Notebook,Stationery,3,4.5,Germany,Berlin
+1031,2025-06-02,Tural,Notebook,Stationery,5,4.5,France,
+1009,2025-06-07,Pierre,Office Chair,Home,1,140.0,Turkey,Istanbul
+1037,2025-06-09,Pierre,Desk Lamp,Home,5,25.0,Germany,Munich
+1040,2025-06-09,Tural,Notebook,Stationery,2,4.5,Germany,Hamburg
+1011,2025-06-18,Sofia,Headphones,Electronics,3,60.0,Azerbaijan,Baku
+1013,2025-06-25,Jonas,Backpack,Accessories,1,45.0,Germany,Munich
+1033,2025-01-07,Murad,Notebook,Stationery,2,4.5,Azerbaijan,Baku
+1007,2025-03-14,Leyla,Office Chair,Home,5,140.0,Germany,Munich
+1028,2025-05-06,Elif,Laptop,Electronics,3,850.0,Azerbaijan,Baku
